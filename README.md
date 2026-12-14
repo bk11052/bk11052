@@ -1,3 +1,12 @@
+<h1 align="center">Byungkyu Kim</h1>
+
+<p align="center">
+  <b>Robot Perception · Localization · 3D Reconstruction</b><br>
+  <sub>로봇의 자기 위치 인식과 3차원 장면 이해</sub>
+</p>
+
+---
+
 ### Tech Stack
 
 **Robotics**
